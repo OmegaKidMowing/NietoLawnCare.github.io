@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nieto Lawn Care provides professional lawn mowing, weed control, trimming, seasonal maintenance, and yard clean-up services. Reliable and affordable local lawn care experts.">
+<meta name="keywords" content="Lawn Care, Lawn Mowing, Weed Control, Hedge Trimming, Yard Clean-Up, Local Lawn Services">
+<meta name="author" content="Nieto Lawn Care">
+<title>Nieto Lawn Care | Professional Lawn Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --green: #2e7d32;
+    --dark: #1f1f1f;
+    --light: #ffffff;
+    --gray: #f4f6f5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--dark);
+    background: var(--light);
+}
+
+/* HEADER */
+header {
+    background: rgba(31,31,31,0.95);
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--green);
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1598755257130-c2aaca1f061c') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 150px 20px;
+    animation: fadeIn 1.5s ease-in;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    margin: 10px;
+    background: var(--green);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #256628;
+}
+
+.btn-dark {
+    background: var(--dark);
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 60px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+/* SERVICES */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: var(--gray);
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+form button {
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer a {
+    color: var(--green);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 12px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    header {
+        flex-direction: column;
+    }
+    nav {
+        margin-top: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nieto Lawn Care</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Professional Lawn Care You Can Count On</h2>
+    <p>Reliable, Affordable, and Quality Lawn Mowing Services</p>
+    <a href="#contact" class="btn">Get a Free Quote</a>
+    <a href="tel:5551234567" class="btn btn-dark">Call Now</a>
+</section>
+
+<section id="about">
+    <h2>About Nieto Lawn Care</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Nieto Lawn Care is a hardworking, family-owned lawn care company committed to attention to detail, punctuality, and total customer satisfaction. We proudly serve local residential and small commercial properties with dependable and professional lawn maintenance solutions.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="card"><h3>🌱 Lawn Mowing</h3><p>Consistent, professional mowing for a healthy and clean lawn.</p></div>
+        <div class="card"><h3>✂️ Edging & Trimming</h3><p>Sharp edges and precision trimming around all borders.</p></div>
+        <div class="card"><h3>🌿 Weed Control</h3><p>Safe and effective weed prevention and treatment solutions.</p></div>
+        <div class="card"><h3>🍂 Yard Clean-Up</h3><p>Seasonal or one-time cleanups to refresh your property.</p></div>
+        <div class="card"><h3>🌼 Seasonal Maintenance</h3><p>Year-round lawn health and upkeep programs.</p></div>
+        <div class="card"><h3>🌳 Hedge & Shrub Trimming</h3><p>Professional shaping and trimming for clean landscaping.</p></div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Our Work</h2>
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+        <img src="https://images.unsplash.com/photo-1560743641-3914f2c45636">
+        <img src="https://images.unsplash.com/photo-1590247813693-5541d1c609fd">
+        <img src="https://images.unsplash.com/photo-1592840062661-69b0d8b66c35">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Request Your Free Estimate Today</h2>
+    <div class="contact-container">
+        <div>
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>Email:</strong> info@nietolawncare.com</p>
+            <p><strong>Service Area:</strong> Your City & Surrounding Areas</p>
+            <p><strong>Business Hours:</strong> Mon–Sat | 8AM–6PM</p>
+
+            <h3 style="margin-top:20px;">Find Us</h3>
+            <iframe 
+                src="https://www.google.com/maps/place/Walnut+Creek+Elementary+School">
+            </iframe>
+        </div>
+
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea rows="5" placeholder="How can we help you?" required></textarea>
+            <button class="btn">Submit Request</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Nieto Lawn Care | All Rights Reserved</p>
+    <p>
+        <a href="#">(1) (402) 547 8562</a> |
+        <a href="#">nieto.cayden@icloud.com</a> |
+        <a href="#">Kid Run business</a>
+    </p>
+</footer>
+
+</body>
+</html>
